@@ -1,0 +1,13 @@
+.tools/
+maven.zip
+target/
+.env
+*.log
+*.mv.db
+*.trace.db
+__pycache__/
+.venv/
+.idea/
+.vscode/
+data/
+*.pid

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#184d39">
+  <title>Bếp Mộc | Thực đơn</title>
+  <link rel="icon" href="/assets/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/customer.css">
+  <script defer src="/assets/lucide.min.js"></script>
+  <script defer src="/live.js"></script>
+  <script defer src="/customer.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap toolbar">
+      <div class="row">
+        <a id="brand" href="./" class="brand"><img src="/assets/brand.svg" width="41" height="41" alt="">Bếp Mộc</a>
+        <div class="table"><i data-lucide="armchair"></i><span id="tableName">Bàn</span></div>
+      </div>
+      <nav aria-label="Dịch vụ tại bàn">
+        <button data-act="home" aria-current="page"><i data-lucide="book-open"></i>Thực đơn</button>
+        <button data-act="orders"><i data-lucide="receipt-text"></i>Đơn của tôi<span id="orderCount" hidden></span></button>
+        <button data-act="call"><i data-lucide="concierge-bell"></i>Gọi nhân viên</button>
+      </nav>
+      <div class="row actions">
+        <button class="round" id="profile" data-act="profile" title="Tài khoản" aria-label="Tài khoản"><i data-lucide="user-round"></i></button>
+        <button class="primary" data-act="cart" aria-label="Giỏ hàng">
+          <i data-lucide="shopping-bag"></i><span>Giỏ hàng</span><b id="cartCount">0</b>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="startup" role="status"><p>Đang mở thực đơn…</p></div>
+    <div id="content" hidden>
+      <section id="suggestions" aria-labelledby="recTitle">
+        <div class="title-row">
+          <h2 id="recTitle"><i data-lucide="sparkles"></i>Gợi ý cho bạn</h2>
+          <div class="row" id="arrows">
+            <button class="round" data-act="prev" aria-label="Gợi ý trước" title="Gợi ý trước"><i data-lucide="chevron-left"></i></button>
+            <button class="round" data-act="next" aria-label="Gợi ý tiếp" title="Gợi ý tiếp"><i data-lucide="chevron-right"></i></button>
+          </div>
+        </div>
+        <div id="picks"></div>
+      </section>
+      <section aria-labelledby="menuTitle" id="menu">
+        <div class="title-row">
+          <h1 id="menuTitle">Thực đơn</h1>
+          <div class="row search-controls">
+            <label class="search"><i data-lucide="search"></i><input id="query" type="search" placeholder="Tìm món ăn..." aria-label="Tìm món ăn" maxlength="120"></label>
+            <button id="filterBtn" data-act="filters" class="square" aria-label="Bộ lọc và sắp xếp" title="Bộ lọc và sắp xếp"><i data-lucide="sliders-horizontal"></i></button>
+          </div>
+        </div>
+        <div id="categories" aria-label="Nhóm món"></div>
+        <div id="activeFilters" hidden></div>
+        <div id="dishes"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><span>Bếp Mộc</span><a href="/ops/"><i data-lucide="briefcase-business"></i>Dành cho nhân viên</a></footer>
+  <dialog id="panel" aria-labelledby="dialogTitle"></dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>
